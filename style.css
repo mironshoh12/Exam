@@ -507,3 +507,97 @@ a{
 .seventhbottom p a{
     color: #888888;
 }
+.eighth{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 110px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.eighthleft{
+    width: 340px;
+}
+.eighthleft h2{
+    color: #1B3764;
+    font-size: 34px;
+    font-weight: 400;
+    line-height: 42px;
+}
+.eighthsline{
+    width: 45px;
+    height: 3px;
+    background-color: #FFCA42;
+    margin: 20px 0 30px;
+}
+.eighthtext{
+    color: #888888;
+    font-size: 14px;
+    line-height: 27px;
+}
+.rating{
+    color: #FFCA42;
+    font-size: 17px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin: 18px 0 12px;
+}
+.rating span{
+    color: #1B3764;
+    margin-left: 6px;
+}
+.overall{
+    color: #1B3764;
+    font-size: 14px;
+}
+.eighthright{
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+.readers{
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+.reader{
+    background-color: #1B3764;
+    width: 316px;
+    padding: 25px 28px;
+}
+.readertop{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+.readertop img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.reader h3{
+    color: white;
+    font-size: 17px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+.stars{
+    color: #FFCA42;
+    font-size: 11px;
+    display: flex;
+    gap: 3px;
+}
+.reader h4{
+    color: white;
+    font-size: 15px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+.reader p{
+    color: #B4C3E0;
+    font-size: 14px;
+    line-height: 24px;
+}
