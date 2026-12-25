@@ -740,3 +740,87 @@ a{
 .subscribe button:hover{
     background-color: #142A4D;
 }
+.eleventh{
+    background-color: #1B3764;
+    width: 100%;
+}
+.eleventhline{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 90px 70px 80px;
+    display: flex;
+    justify-content: space-between;
+}
+.footerlogo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    margin-bottom: 20px;
+}
+.footerlogo img{
+    height: 30px;
+}
+.footericons{
+    display: flex;
+    gap: 9px;
+}
+.footericons a{
+    width: 50px;
+    height: 50px;
+    border: 1px solid #FFCA42;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footericons a:hover{
+    background-color: #FFCA42;
+    color: #1B3764;
+}
+.footerlinks h3{
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 28px;
+}
+.footerlinks a{
+    display: block;
+    color: #B4C3E0;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.footerlinks a:hover{
+    color: #FFCA42;
+}
+.footerlinks i{
+    color: #FFCA42;
+    margin-right: 10px;
+}
+.footertouch h3{
+    color: white;
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 28px;
+}
+.touch{
+    display: flex;
+    margin-bottom: 26px;
+}
+.touch h4{
+    color: white;
+    width: 90px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 24px;
+}
+.touch p{
+    color: #B4C3E0;
+    font-size: 14px;
+    line-height: 24px;
+}
+.footerbottom{
+    color: #B4C3E0;
+    font-size: 14px;
+    text-align: center;
+    padding-bottom: 30px;
+}
