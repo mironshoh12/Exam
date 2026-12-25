@@ -1,0 +1,120 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.first{
+    background-color: #1B3764;
+    width: 100%;
+}
+.firstsfirstline{
+    padding: 25px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.firstlineleft{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.firstlogo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+.firstlogo img{
+    height: 30px;
+}
+.firsticons{
+    display: flex;
+    gap: 10px;
+}
+.firsticons a{
+    background-color: white;
+    color: black;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.firstlineright{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+.firstlineright .firsthome{
+    color: #FFCA42;
+}
+.first .firstbtn{
+    background-color: #FFCA42;
+    color: #1B3764;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 16px 40px;
+}
+.first .firstbtn:hover{
+    background-color: #F0B92E;
+}
+.firstssecondline{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 7px 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.welcome{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 18px;
+}
+.secondlineleft h1{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 50px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+.secondtext{
+    color: #B4C3E0;
+    line-height: 25px;
+}
+.secondbuttons{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 35px 0;
+}
+.demo{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border-bottom: 1px solid white;
+    padding-bottom: 4px;
+}
+.secondinfo{
+    display: flex;
+    gap: 50px;
+}
+.info h3{
+    color: #FFCA42;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 400;
+    margin-bottom: 8px;
+}
+.info p{
+    color: #B4C3E0;
+    font-size: 14px;
+}
+.secondlineright img{
+    width: 450px;
+}
