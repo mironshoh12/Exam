@@ -1,27 +1,45 @@
-.hf{
-    margin-top: 50px;
-    color: #1B3764;
+.fifth{
+    background-color: #1B3764;
+    width: 100%;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    text-align: center;
-    font-weight: 400;
 }
-.fourthimg{
+.fifthline{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 70px;
     display: flex;
-    text-align: center;
-    justify-content: center;
-    gap: 50px;
+    justify-content: space-between;
+    align-items: center;
 }
-.imgg{
-    max-width: 190px;
-    max-height: 100px;
-}
-.p1{
+.fifthleft h2{
+    color: white;
+    font-size: 40px;
     font-weight: 400;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
-    color: #969AA0;
+    margin-bottom: 25px;
 }
-.h31{
+.fifthsline{
+    width: 45px;
+    height: 3px;
+    background-color: #FFCA42;
+    margin-bottom: 25px;
+}
+.fifthleft p{
+    color: #B4C3E0;
+    font-size: 16px;
+    line-height: 25px;
+    margin-bottom: 25px;
+}
+.fifthbtn{
+    display: inline-block;
+    color: white;
+    border: 2px solid #FFCA42;
+    padding: 16px 42px;
+}
+.fifthbtn:hover{
+    background-color: #FFCA42;
     color: #1B3764;
-    font-weight: 400;
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.fifthright img{
+    display: block;
+    width: 460px;
 }
