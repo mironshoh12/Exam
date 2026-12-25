@@ -414,3 +414,96 @@ a{
     object-fit: cover;
     box-shadow: 0 0 10px #CCCCCC;
 }
+.seventh{
+    background-color: #F5F8FE;
+    width: 100%;
+}
+.seventhline{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 70px;
+}
+.seventh h2{
+    color: #1B3764;
+    font-size: 36px;
+    font-weight: 400;
+    text-align: center;
+}
+.seventhsline{
+    width: 45px;
+    height: 3px;
+    background-color: #FFCA42;
+    margin: 20px auto 55px;
+}
+.chapters{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 32px 26px;
+}
+.chapter{
+    background-color: white;
+    width: 517px;
+    padding: 32px;
+}
+.chapter h3{
+    color: #1B3764;
+    font-size: 23px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+.chapter p{
+    color: #888888;
+    font-size: 15px;
+    line-height: 26px;
+}
+.chapterinfo{
+    display: flex;
+    align-items: center;
+    margin-top: 12px;
+}
+.dot{
+    background-color: #FFCA42;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+.chapterinfo h4{
+    color: #1B3764;
+    font-size: 17px;
+    font-weight: 400;
+    margin-right: 12px;
+}
+.chapterinfo span{
+    color: #888888;
+    font-size: 14px;
+    margin-right: 40px;
+}
+.seventhbottom{
+    text-align: center;
+    margin-top: 55px;
+}
+.seventhbtn{
+    display: inline-block;
+    background-color: #FFCA42;
+    color: #1B3764;
+    font-size: 17px;
+    padding: 21px 80px;
+    margin-bottom: 28px;
+}
+.seventhbtn:hover{
+    background-color: #F0B92E;
+}
+.seventhbottom p{
+    color: #888888;
+    font-size: 15px;
+    line-height: 23px;
+}
+.seventhbottom b{
+    color: #1B3764;
+    font-weight: 400;
+}
+.seventhbottom p a{
+    color: #888888;
+}
