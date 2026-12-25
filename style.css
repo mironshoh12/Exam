@@ -680,3 +680,63 @@ a{
     color: #1B3764;
     font-size: 13px;
 }
+.tenth{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 70px;
+}
+.updates{
+    background-color: #FFCA42;
+    padding: 75px 50px 90px;
+    border-radius: 4px;
+    box-shadow: 0 0 12px #CCCCCC;
+    text-align: center;
+}
+.updates h2{
+    color: #1B3764;
+    font-size: 34px;
+    font-weight: 400;
+}
+.tenthsline{
+    width: 45px;
+    height: 3px;
+    background-color: #1B3764;
+    margin: 20px auto 22px;
+}
+.updates p{
+    color: #1B3764;
+    font-size: 14px;
+    line-height: 24px;
+}
+.subscribe{
+    display: flex;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 40px;
+}
+.subscribe input{
+    width: 535px;
+    height: 57px;
+    padding: 0 30px;
+    border: none;
+    outline: none;
+    color: #1B3764;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+}
+.subscribe input::placeholder{
+    color: #B4C3E0;
+}
+.subscribe button{
+    background-color: #1B3764;
+    color: white;
+    width: 267px;
+    height: 57px;
+    border: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+}
+.subscribe button:hover{
+    background-color: #142A4D;
+}
